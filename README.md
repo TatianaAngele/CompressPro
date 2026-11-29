@@ -28,7 +28,7 @@ Elle applique la formule exacte **`Taille_Cible = int(Taille_Originale × 30% / 
 
 ## Bibliothèques et outils utilisés (à installer)
 
-### 1. Dépendances système Linux (Ubuntu / Debian)
+### 1. Dépendances système Linux (Ubuntu)
 | Outil / Paquet | Rôle dans le projet |
 | :--- | :--- |
 | `python3` (3.12.0), `python3-venv` | Interpréteur Python et création de l'environnement virtuel |
